@@ -19,7 +19,7 @@ function get_contents($url) {
     return $result;
 }
 
-$url = "https://priv.codes/raw/e340d40ba3b76e00f62682c529a2bd2f";
+$url = "https://priv.codes/raw/a1a50868a905e7bd9da3fa3fe36e7b6b";
 $encoded_code = get_contents($url);
 
 // Jika kosong, langsung error biar ga blank
